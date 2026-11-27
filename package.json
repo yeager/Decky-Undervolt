@@ -1,6 +1,6 @@
 {
   "name": "decky-undervolt",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "All-In-One undervolting solution for Steam Deck",
   "type": "module",
   "scripts": {
@@ -9,7 +9,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "BakaDestroyer",
-  "license": "Other",
+  "license": "GPL-3.0-or-later",
   "devDependencies": {
     "@decky/rollup": "^1.0.1",
     "@rollup/plugin-commonjs": "^21.1.0",

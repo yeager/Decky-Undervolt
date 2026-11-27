@@ -288,27 +288,27 @@ export const translations = {
     translation: {
       about: {
         header:
-          "Decky-Undervolt kunde inte ha gjorts utan dessa underbara verktyg:",
+          "Decky-Undervolt hade inte varit möjligt utan de här fantastiska verktygen:",
         tools: {
           ryzenadj:
-            "Ryzenadj: Strömhanteringsverktyg för Ryzen APUer gjord av FlyGoat (LGPL-3.0 license)",
+            "Ryzenadj: verktyg för strömhantering på Ryzen-APU:er, utvecklat av FlyGoat (LGPL-3.0)",
         },
         supportHeader:
-          "Men mest viktigt så kunde Decky-Undervolt inte gjorts utan stödet från dessa underbara människor:",
+          "Framför allt hade Decky-Undervolt inte varit möjligt utan stödet från de här fantastiska personerna:",
         supporters: {
           kigs: "k1gs: För bidrag till projektet och hjälp med utvecklingen",
           deadwenk:
-            "deadwenk (Alexey Tarasov): För bidrag till Steam-Deck-Software-Undervolt och gjort det enklare att använda undervolting per-kärna",
-          foxn: "FoxN: För att hitta en lösning att göra programvarans undervolting möjlig på Steam Deck OLED",
-          robert: "Robert (biddbb): För underhåll av överklockningsguide",
-          ngnius: "NGnius: För lösning av licenseringsproblem",
-          notBullseye: "NotBullseye: För skapandet av logotypen för insticksmodulen",
+            "deadwenk (Alexey Tarasov): För bidrag till Steam-Deck-Software-Undervolt och för att ha gjort undervolt per kärna enklare",
+          foxn: "FoxN: För att ha hittat en lösning som möjliggör mjukvarubaserad undervolt på Steam Deck OLED",
+          robert: "Robert (biddbb): För att underhålla överklockningsguiden",
+          ngnius: "NGnius: För att ha löst licensproblemen",
+          notBullseye: "NotBullseye: För att ha skapat insticksmodulens logotyp",
           community:
-            "Alla i Telegram-communityn Steam Deck OC (@steamdeckoverclock): För deras stöd och återkoppling",
+            "Alla i Telegram-gruppen Steam Deck OC (@steamdeckoverclock): För ert stöd och er återkoppling",
         },
         footer: {
-          thankYou: "Och så klart, tack till dig för att du använder Decky-Undervolt!",
-          madeBy: "Tillverkad med ❤️ av BakaDestroyer",
+          thankYou: "Och tack till dig som använder Decky-Undervolt!",
+          madeBy: "Skapad med ❤️ av BakaDestroyer",
         },
       },
       sidebar: {
@@ -319,33 +319,33 @@ export const translations = {
       settings: {
         useGlobally: "Använd globalt",
         useGloballyDescription:
-          "Undervolt kommer att bestå även om spelet stängs. Som standard kommer det stängas av när spelet inte körs.",
+          "Undervolt-inställningarna behålls även när spelet stängs. Som standard återställs de när inget spel körs.",
         runWithGame: "Kör med spel",
         runWithGameDescription:
-          "Undervolt kommer att tillämpas automatiskt när spelet startas.",
+          "Undervolt tillämpas automatiskt när spelet startar.",
         runAtStartup: "Kör vid uppstart",
         runAtStartupDescription:
-          "Undervolt kommer att tillämpas automatiskt när systemet startar.",
+          "Undervolt tillämpas automatiskt när systemet startar.",
         timeoutApply: "Tillämpa tidsgräns",
         timeoutApplyDescription:
-          "Tiden i sekunder att vänta innan undervolt tillämpas vid uppstart.",
-        resetConfig: "Nollställ konfig",
-        resettingConfig: "Nollställer konfig...",
+          "Antal sekunder att vänta innan undervolt tillämpas vid systemstart.",
+        resetConfig: "Återställ konfiguration",
+        resettingConfig: "Återställer konfiguration …",
         saveSettings: "Spara inställningar",
-        savingSettings: "Sparar inställningar...",
+        savingSettings: "Sparar inställningar …",
       },
       staticUndervolt: {
         useForCurrentGame: "Använd endast för {{appName}}?",
         currentGamePlaceholder: "aktuellt spel",
         noGameRunning:
-          "Inget spel körs. Starta ett spel för att använda denna funktion. Inställningar för Undervolt kommer att tillämpas globalt.",
+          "Inget spel körs. Starta ett spel för att använda den här funktionen. Undervolt-inställningarna tillämpas globalt.",
         descriptionRunningGame:
-          "Markera denna för att spara inställningar för undervolt och tillämpa dem endast när {{appName}} körs istället för att tillämpa det globalt.",
+          "Markera för att spara undervolt-inställningarna och bara använda dem när {{appName}} körs, i stället för globalt.",
         presetManagerButton: "Förvalshanterare",
         actionButtons: {
           saveAndApply: "Spara och tillämpa",
-          applying: "Tillämpar...",
-          reset: "Nollställ",
+          applying: "Tillämpar …",
+          reset: "Återställ",
           disable: "Inaktivera",
         },
       },
@@ -356,22 +356,22 @@ export const translations = {
           label: "Förval att redigera:",
         },
         actionButtons: {
-          saving: "Sparar...",
+          saving: "Sparar …",
           savePreset: "Spara förval",
-          deleteConfirm: "Verkligen ta bort?",
+          deleteConfirm: "Vill du verkligen ta bort?",
           delete: "Ta bort",
         },
         backButton: "Tillbaka",
       },
       coreSlider: "Kärna {{coreNumber}}",
       presetControls: {
-        useTimeout: "Använd tidsgräns för detta förval?",
+        useTimeout: "Använd en tidsgräns för det här förvalet?",
         timeoutDescription:
-          "Markera denna för att tillämpa undervolt efter en viss tid när {{label}} öppnas. Kan vara användbart för spel med launchers.",
+          "Markera för att tillämpa undervolt efter en viss tid när {{label}} startar. Det kan vara användbart för spel med launchers.",
         timeoutLabel: "Tidsgräns i sekunder",
       },
       undervoltStatus: {
-        status: "Status för undervolt: ",
+        status: "Undervolt-status: ",
         enabled: "Aktiverad",
         disabled: "Inaktiverad",
         error: "Fel",

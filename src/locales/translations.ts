@@ -524,6 +524,8 @@ export const translations = {
       staticUndervolt: {
         useForCurrentGame: "Använd endast för {{appName}}?",
         currentGamePlaceholder: "aktuellt spel",
+        runningAutomaticallyDisabled:
+          'Funktionen är inaktiverad eftersom "Kör med spel" inte är aktiverat i inställningarna för insticksmodulen.',
         noGameRunning:
           "Inget spel körs. Starta ett spel för att använda den här funktionen. Undervolt-inställningarna tillämpas globalt.",
         descriptionRunningGame:
@@ -563,6 +565,59 @@ export const translations = {
         disabled: "Inaktiverad",
         error: "Fel",
         scheduled: "Schemalagd",
+      },
+      faq: {
+        general: {
+          curveOptimizer: {
+            header: "Vad är Curve Optimizer?",
+            body: "Curve Optimizer är ett verktyg som låter dig sänka spänningen separat för varje processorkärna. Det minskar spänningen som en kärna använder när den ökar sin klockfrekvens. Lägre spänning kan göra processorn svalare och effektivare, och ibland även ge högre prestanda eftersom det finns mer utrymme inom temperatur- och effektgränserna.",
+          },
+          biosUndervolt: {
+            header: "Varför använda den här insticksmodulen i stället för undervolt i BIOS?",
+            body: "Den här insticksmodulen stöder undervolt per kärna och påverkar processorn endast vid högre klockfrekvenser, vilket ger mer precisa och stabila inställningar. Du kan också skapa olika förval för olika spel och anpassa prestanda och temperatur efter belastningen. En spänningsförskjutning i BIOS gäller däremot alla kärnor och effektlägen och kan orsaka instabilitet.",
+          },
+          combineUndervolt: {
+            header: "Kan jag kombinera Curve Optimizer med undervolt i BIOS?",
+            body: "Nej. Kombinera inte Curve Optimizer med undervolt i BIOS. Använd det ena eller det andra. Om du kombinerar dem kan systemet bli instabilt eller krascha.",
+          },
+          minusSign: {
+            header: "Varför visas värdena utan minustecken?",
+            body: 'Värdena visas utan minustecken för enkelhets skull. Minustecknet läggs till automatiskt när undervolt tillämpas. Insticksmodulen heter "Decky-UNDERVOLT" av en anledning.',
+          },
+          screwUp: {
+            header: "Kan insticksmodulen skada min Steam Deck?",
+            body: "Nej. En alltför aggressiv undervolt kan göra systemet instabilt eller få det att krascha, men den skadar inte din Steam Deck.",
+          },
+          dynamicUndervolt: {
+            header: "När släpps funktionen för dynamisk undervolt?",
+            body: "<div style='text-align: center'><img style='height: 300px' src='https://images.steamusercontent.com/ugc/2387556983693037950/7CD44486CA98629E82DFE5C65D0C870D2E8E4479/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false' alt='Snart'></div>",
+          },
+        },
+        staticUndervolt: {
+          curveOptimizerStep: {
+            header: "Vilket Curve Optimizer-värde ska jag använda på min Steam Deck?",
+            body: "Steam Deck klarar ofta värden på −20 eller −25 för varje kärna, men det beror på det enskilda exemplaret. Börja med −20 och testa stabiliteten. Om allt fungerar kan du prova −25. Om systemet blir instabilt kan du prova −15 eller −10.",
+          },
+          moreAggressiveUndervolt: {
+            header: "Hur kan jag använda en mer aggressiv undervolt?",
+            body: "Du kan prova en mer aggressiv undervolt när du kör ett processortungt spel (till exempel med cirka 100 % processorbelastning) eller om du har begränsat frekvensen till 1,5 GHz eller lägre.",
+          },
+          presets: {
+            header: "Varför använda undervolt-förval för olika spel?",
+            body: "Vissa spel belastar processorn mer än andra. Du kan till exempel behöva en mer aggressiv undervolt för Cyberpunk 2077 än för Stardew Valley. Med separata förval kan du använda olika inställningar för varje spel och förlänga batteritiden.",
+          },
+          createPreset: {
+            header: "Hur skapar jag förval för olika spel?",
+            body: 'Aktivera kryssrutan "Kör med spel" i inställningarna för insticksmodulen. När du startar ett spel kan du skapa ett nytt förval för det.',
+          },
+          deletePreset: {
+            header: "Hur tar jag bort ett spelförval?",
+            body: 'Klicka på knappen "Ta bort" i förvalshanteraren.',
+          },
+        },
+        sidebar: { title: "Vanliga frågor" },
+        generalHelp: { title: "Allmänt" },
+        staticUndervoltHelp: { title: "Statisk undervolt" },
       },
     },
   },
